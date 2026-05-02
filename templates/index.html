@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POLYMUN — Модель ООН Политеха</title>
+    <meta name="description" content="POLYMUN — ежегодная молодёжная конференция Модель ООН на базе СПбПУ Петра Великого. Регистрация участников, комитеты, информация.">
+    <meta property="og:title" content="POLYMUN — Модель ООН Политеха">
+    <meta property="og:description" content="Мир в твоих руках. Ежегодная молодёжная конференция Модель ООН Политеха.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#hero" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" width="42" height="42">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#4D9FFF" stroke-width="2"/>
+                        <ellipse cx="50" cy="50" rx="20" ry="45" fill="none" stroke="#4D9FFF" stroke-width="1.5"/>
+                        <ellipse cx="50" cy="50" rx="35" ry="45" fill="none" stroke="#4D9FFF" stroke-width="1" transform="rotate(0 50 50)"/>
+                        <line x1="5" y1="50" x2="95" y2="50" stroke="#4D9FFF" stroke-width="1.5"/>
+                        <line x1="15" y1="30" x2="85" y2="30" stroke="#4D9FFF" stroke-width="1"/>
+                        <line x1="15" y1="70" x2="85" y2="70" stroke="#4D9FFF" stroke-width="1"/>
+                    </svg>
+                </div>
+                <span class="logo-text">POLYMUN</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#about" class="nav-link">О Модели</a>
+                <a href="#committees" class="nav-link">Комитеты</a>
+                <a href="#how-it-works" class="nav-link">Участие</a>
+                <a href="#team" class="nav-link">Команда</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+                <a href="#register" class="nav-btn">Подать заявку</a>
+            </nav>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="grid-lines"></div>
+            <div class="globe-container">
+                <div class="globe"></div>
+            </div>
+        </div>
+        <div class="container hero-content">
+            <p class="hero-subtitle animate-fade-up">Модель ООН Политеха</p>
+            <h1 class="hero-title animate-fade-up delay-1">
+                <span class="hero-accent">МИР</span><br>
+                В ТВОИХ РУКАХ
+            </h1>
+            <p class="hero-date animate-fade-up delay-2">POLYMUN 2026</p>
+            <div class="countdown animate-fade-up delay-3" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">00</span>
+                    <span class="countdown-label">дней</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">00</span>
+                    <span class="countdown-label">часов</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">00</span>
+                    <span class="countdown-label">минут</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">00</span>
+                    <span class="countdown-label">секунд</span>
+                </div>
+            </div>
+            <a href="#register" class="btn btn-primary animate-fade-up delay-4">Подать заявку</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Что такое <span class="text-accent">Модель ООН</span>?</h2>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll">
+                    <p>Модель ООН — это молодёжная конференция, в ходе которой участники становятся делегатами различных стран и воспроизводят работу органов Организации Объединённых Наций.</p>
+                    <p>Задача участников — абстрагироваться от собственных взглядов и отстаивать позицию государства, которое они представляют. Результатом дискуссий и переговоров становится совместно сформированная резолюция по решению глобальных проблем.</p>
+                    <p><strong>Модель ООН Политеха (POLYMUN)</strong> — ежегодная конференция на базе Санкт-Петербургского политехнического университета Петра Великого, объединяющая студентов и школьников из десятков образовательных учреждений России и зарубежных стран.</p>
+                </div>
+                <div class="about-features animate-on-scroll">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#4D9FFF" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Дебаты</h3>
+                        <p>Жаркие дискуссии по актуальным мировым проблемам</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#4D9FFF" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Нетворкинг</h3>
+                        <p>Знакомства с единомышленниками из разных вузов и стран</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#4D9FFF" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h3>Опыт</h3>
+                        <p>Навыки публичных выступлений, переговоров и дипломатии</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#4D9FFF" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <h3>Глобальность</h3>
+                        <p>Участники из 17+ образовательных учреждений</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section section-dark" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number" data-target="120">0</div>
+                    <div class="stat-label">Участников</div>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number" data-target="4">0</div>
+                    <div class="stat-label">Комитета</div>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number" data-target="17">0</div>
+                    <div class="stat-label">Вузов и школ</div>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Лет проведения</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Committees -->
+    <section class="section" id="committees">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Комитеты</h2>
+            <p class="section-subtitle animate-on-scroll">Выберите комитет и подайте заявку на участие</p>
+            <div class="committees-grid" id="committees-grid">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-dark" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Как <span class="text-accent">принять участие</span>?</h2>
+            <div class="steps-grid">
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">01</div>
+                    <h3>Выберите комитет</h3>
+                    <p>Изучите описание комитетов и выберите тот, который вас интересует больше всего</p>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">02</div>
+                    <h3>Подайте заявку</h3>
+                    <p>Заполните форму регистрации на сайте, указав свои данные и мотивацию</p>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">03</div>
+                    <h3>Получите страну</h3>
+                    <p>Секретариат назначит вам страну для представления в выбранном комитете</p>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">04</div>
+                    <h3>Подготовьтесь</h3>
+                    <p>Изучите позицию вашей страны по повестке дня и подготовьте выступление</p>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">05</div>
+                    <h3>Участвуйте!</h3>
+                    <p>Представляйте свою страну, ведите переговоры и работайте над резолюцией</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section" id="team">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Команда <span class="text-accent">POLYMUN</span></h2>
+            <p class="section-subtitle animate-on-scroll">Организаторы и секретариат конференции</p>
+            <div class="team-grid">
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100" width="80" height="80"><circle cx="50" cy="40" r="20" fill="#4D9FFF" opacity="0.3"/><circle cx="50" cy="40" r="18" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><path d="M20 90 C20 65 80 65 80 90" fill="#4D9FFF" opacity="0.3"/><path d="M20 90 C20 65 80 65 80 90" fill="none" stroke="#4D9FFF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Генеральный секретарь</h3>
+                    <p class="team-role">Руководство конференцией</p>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100" width="80" height="80"><circle cx="50" cy="40" r="20" fill="#4D9FFF" opacity="0.3"/><circle cx="50" cy="40" r="18" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><path d="M20 90 C20 65 80 65 80 90" fill="#4D9FFF" opacity="0.3"/><path d="M20 90 C20 65 80 65 80 90" fill="none" stroke="#4D9FFF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Заместитель Генсека</h3>
+                    <p class="team-role">Координация комитетов</p>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100" width="80" height="80"><circle cx="50" cy="40" r="20" fill="#4D9FFF" opacity="0.3"/><circle cx="50" cy="40" r="18" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><path d="M20 90 C20 65 80 65 80 90" fill="#4D9FFF" opacity="0.3"/><path d="M20 90 C20 65 80 65 80 90" fill="none" stroke="#4D9FFF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Пресс-секретарь</h3>
+                    <p class="team-role">Медиа и коммуникации</p>
+                </div>
+                <div class="team-card animate-on-scroll">
+                    <div class="team-avatar">
+                        <svg viewBox="0 0 100 100" width="80" height="80"><circle cx="50" cy="40" r="20" fill="#4D9FFF" opacity="0.3"/><circle cx="50" cy="40" r="18" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><path d="M20 90 C20 65 80 65 80 90" fill="#4D9FFF" opacity="0.3"/><path d="M20 90 C20 65 80 65 80 90" fill="none" stroke="#4D9FFF" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Ивент-менеджер</h3>
+                    <p class="team-role">Организация мероприятий</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="section section-dark" id="register">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Подать <span class="text-accent">заявку</span></h2>
+            <p class="section-subtitle animate-on-scroll">Заполните форму для регистрации в качестве делегата</p>
+            <div class="form-container animate-on-scroll">
+                <form id="registration-form" class="reg-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="full_name">ФИО <span class="required">*</span></label>
+                            <input type="text" id="full_name" name="full_name" required placeholder="Иванов Иван Иванович">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div class="form-group">
+                            <label for="university">Учебное заведение <span class="required">*</span></label>
+                            <input type="text" id="university" name="university" required placeholder="СПбПУ">
+                        </div>
+                        <div class="form-group">
+                            <label for="faculty">Факультет / Институт</label>
+                            <input type="text" id="faculty" name="faculty" placeholder="ИПМЭиТ">
+                        </div>
+                        <div class="form-group">
+                            <label for="year_of_study">Курс</label>
+                            <select id="year_of_study" name="year_of_study">
+                                <option value="">Выберите курс</option>
+                                <option value="school">Школьник</option>
+                                <option value="1">1 курс</option>
+                                <option value="2">2 курс</option>
+                                <option value="3">3 курс</option>
+                                <option value="4">4 курс</option>
+                                <option value="master">Магистратура</option>
+                                <option value="postgrad">Аспирантура</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="committee_id">Комитет <span class="required">*</span></label>
+                            <select id="committee_id" name="committee_id" required>
+                                <option value="">Выберите комитет</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="preferred_country">Желаемая страна</label>
+                            <input type="text" id="preferred_country" name="preferred_country" placeholder="Например: Франция">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="experience">Опыт участия в Моделях ООН</label>
+                            <textarea id="experience" name="experience" rows="3" placeholder="Расскажите о вашем опыте (если есть)"></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="motivation">Мотивация</label>
+                            <textarea id="motivation" name="motivation" rows="3" placeholder="Почему вы хотите участвовать?"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">Отправить заявку</button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Частые <span class="text-accent">вопросы</span></h2>
+            <div class="faq-list animate-on-scroll">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Нужен ли опыт участия в Моделях ООН?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Нет, опыт не обязателен! POLYMUN открыт для всех — мы проводим подготовительные сессии для новичков, где объясняем правила процедуры и помогаем подготовиться.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Кто может участвовать?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Студенты вузов и старшеклассники (9-11 классы). Участники из любых образовательных учреждений приветствуются — не только из СПбПУ.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Сколько стоит участие?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Участие в POLYMUN бесплатное. Мы стремимся сделать Модель ООН доступной для всех.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Как выбирается страна для делегата?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Вы можете указать желаемую страну при регистрации. Секретариат учтёт ваши предпочтения, но окончательное распределение зависит от количества заявок и баланса комитета.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Сколько длится конференция?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Конференция обычно проходит в течение 2 дней. Заседания комитетов чередуются с культурной программой и неформальным общением.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Где проходит POLYMUN?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>На базе Санкт-Петербургского политехнического университета Петра Великого (СПбПУ), Институт промышленного менеджмента, экономики и торговли (ИПМЭиТ).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="section section-dark" id="partners">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Партнёры</h2>
+            <div class="partners-grid animate-on-scroll">
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <svg viewBox="0 0 60 60" width="60" height="60"><circle cx="30" cy="30" r="25" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><text x="30" y="35" text-anchor="middle" fill="#4D9FFF" font-size="10" font-family="Montserrat">СПбПУ</text></svg>
+                    </div>
+                    <p>СПбПУ Петра Великого</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <svg viewBox="0 0 60 60" width="60" height="60"><circle cx="30" cy="30" r="25" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><text x="30" y="35" text-anchor="middle" fill="#4D9FFF" font-size="8" font-family="Montserrat">ИПМЭиТ</text></svg>
+                    </div>
+                    <p>ИПМЭиТ</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <svg viewBox="0 0 60 60" width="60" height="60"><circle cx="30" cy="30" r="25" fill="none" stroke="#4D9FFF" stroke-width="1.5"/><text x="30" y="35" text-anchor="middle" fill="#4D9FFF" font-size="8" font-family="Montserrat">ПМЭФ</text></svg>
+                    </div>
+                    <p>ПМЭФ 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts / Footer -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 100 100" width="36" height="36">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="#4D9FFF" stroke-width="2"/>
+                                <ellipse cx="50" cy="50" rx="20" ry="45" fill="none" stroke="#4D9FFF" stroke-width="1.5"/>
+                                <line x1="5" y1="50" x2="95" y2="50" stroke="#4D9FFF" stroke-width="1.5"/>
+                                <line x1="15" y1="30" x2="85" y2="30" stroke="#4D9FFF" stroke-width="1"/>
+                                <line x1="15" y1="70" x2="85" y2="70" stroke="#4D9FFF" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">POLYMUN</span>
+                    </div>
+                    <p class="footer-desc">Модель ООН Политеха — мир в твоих руках</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="#about">О Модели</a>
+                    <a href="#committees">Комитеты</a>
+                    <a href="#how-it-works">Участие</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="mailto:polymun@spbstu.ru">polymun@spbstu.ru</a>
+                    <p>Санкт-Петербург, Политехническая ул., 29</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="https://vk.com/polymun" target="_blank" rel="noopener" class="social-link" title="ВКонтакте">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#4D9FFF"><path d="M21.547 7h-3.29a.743.743 0 0 0-.655.392s-1.312 2.416-1.734 3.23C14.734 12.813 14 12.126 14 11.11V7.603A1.104 1.104 0 0 0 12.896 6.5h-2.474a1.982 1.982 0 0 0-1.75.813s1.255-.204 1.255 1.49c0 .42.022 1.626.04 2.64a.73.73 0 0 1-1.272.503 21.54 21.54 0 0 1-2.498-4.543.693.693 0 0 0-.63-.403h-2.99a.508.508 0 0 0-.48.685C3.005 10.175 6.918 18 11.38 18h1.878a.742.742 0 0 0 .742-.742v-1.135a.73.73 0 0 1 1.23-.53l2.247 2.112a1.09 1.09 0 0 0 .746.295h2.953c1.424 0 1.424-.988.647-1.753-.546-.538-2.518-2.617-2.518-2.617a1.02 1.02 0 0 1-.078-1.323c.637-.84 1.68-2.212 2.122-2.8.603-.804 1.697-2.507.197-2.507z"/></svg>
+                        </a>
+                        <a href="https://t.me/polymun" target="_blank" rel="noopener" class="social-link" title="Telegram">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="#4D9FFF"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024-2026 POLYMUN — Модель ООН Политеха. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Наверх">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- Registration Modal (for committee cards) -->
+    <div class="modal-overlay" id="committee-modal">
+        <div class="modal">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+            <div id="modal-info"></div>
+            <a href="#register" class="btn btn-primary" id="modal-register-btn" onclick="document.getElementById('committee-modal').classList.remove('active')">Подать заявку в этот комитет</a>
+        </div>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
